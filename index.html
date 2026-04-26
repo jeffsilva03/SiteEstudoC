@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C_STUDY — Terminal de Estudo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Boot Screen -->
+    <div id="boot">
+      <div id="boot-inner">
+        <div id="boot-title">C_STUDY v1.0</div>
+        <div id="boot-lines"></div>
+        <div id="boot-bar"><div id="boot-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- App -->
+    <div id="app" style="display: none">
+      <!-- Topbar -->
+      <div id="topbar">
+        <div style="display: flex; align-items: center; gap: 12px">
+          <div class="dots">
+            <div class="dot" style="background: #ff5f57"></div>
+            <div class="dot" style="background: #ffbd2e"></div>
+            <div class="dot" style="background: #28c840"></div>
+          </div>
+          <span style="color: var(--dim)">C_STUDY — Terminal de Estudo</span>
+        </div>
+        <span id="clock" style="color: var(--dim)"></span>
+      </div>
+
+      <div id="main-wrap">
+        <!-- Sidebar -->
+        <div id="sidebar">
+          <button id="sidebar-toggle" onclick="toggleSidebar()">◁</button>
+          <div id="nav-buttons"></div>
+          <div id="sidebar-footer">v1.0 — 9 módulos</div>
+        </div>
+
+        <!-- Content -->
+        <div id="content-area">
+          <div id="breadcrumb"></div>
+          <div id="page-content"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
